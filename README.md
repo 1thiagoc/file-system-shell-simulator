@@ -3,7 +3,7 @@
 **Autores:** Thiago Cavalcante da Silva
 **Disciplina:** Sistemas Operacionais  
 **Entrega:** AVA — PDF do README (05/12/2025)  
-**Repositório GitHub:** https://github.com/SEU_USUARIO/sistemasoperacionais  <!-- substitua pelo link real -->
+**Repositório GitHub:** https://github.com/1thiagoc/file-system-shell-simulator
 
 ---
 
